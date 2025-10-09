@@ -17,7 +17,7 @@ int main(){
 
 // queue question basic lavel 
 
-/*#include<iostream>
+/* #include<iostream>
 #include<queue>
 using namespace std; 
 int main (){
@@ -39,7 +39,27 @@ q.pop();
 }
 return 0 ;
 
-}*
+}*/
 
 
 
+#include<iostream>
+using namespace std;
+#define n 5
+class myQueue{
+   public:
+   int arr[n];
+   int f=-1;
+   int r=-1;
+   void push (int val ){
+        if (r == n - 1) {
+            cout << "Queue Overflow" << endl;
+            return;
+        }
+        if (f == -1) f = 0; // First element being inserted
+        r++;
+        arr[r] = val;
+        cout << "Pushed " << val << " into queue." << endl;
+    }
+ return 0; 
+   }
